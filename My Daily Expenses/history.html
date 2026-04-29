@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>History</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="themes">
+  <button onclick="setTheme('pink')">🌸</button>
+  <button onclick="setTheme('green')">🌿</button>
+  <button onclick="setTheme('blue')">☁️</button>
+</div>
+
+<div class="app">
+  <h2>📜 Transaction History</h2>
+
+  <div id="history"></div>
+
+  <button onclick="goBack()">⬅ Back</button>
+</div>
+
+<script src="script.js"></script>
+
+<script>
+  // Load history only
+  window.onload = function () {
+    loadHistoryOnly();
+
+    let savedTheme = localStorage.getItem("theme") || "pink";
+    document.body.classList.add(savedTheme);
+  };
+</script>
+
+</body>
+</html>

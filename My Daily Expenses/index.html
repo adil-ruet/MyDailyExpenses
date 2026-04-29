@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Daily Expenses</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="themes">
+  <button onclick="setTheme('pink')" title="Baby Pink">🌸</button>
+  <button onclick="setTheme('green')" title="Light Green">🌿</button>
+  <button onclick="setTheme('blue')" title="Sky Blue">☁️</button>
+</div>
+
+<div class="app">
+  <h2>💰 My Daily Expenses</h2>
+
+  <!-- Add Balance -->
+  <input type="number" id="addAmount" placeholder="Add balance">
+  <button onclick="addBalance()">Add Balance</button>
+  <button onclick="openHistory()">View History</button>
+
+  <!-- Add Expense -->
+  <input type="number" id="amount" placeholder="Enter expense">
+
+  <select id="category" onchange="toggleOtherInput()">
+  <option value="Food">Food</option>
+  <option value="Travel">Travel</option>
+  <option value="Drinks">Drinks</option>
+  <option value="Clothes">Clothes</option>
+  <option value="Books/Notes">Books/Notes</option>
+  <option value="Others">Others</option>
+  </select>
+
+<input type="text" id="otherCategory" placeholder="Enter category" style="display:none; margin-top:10px;">
+
+  <button onclick="addExpense()">Add Expense</button>
+
+  <!-- Output -->
+  <h3>Added: <span id="added">0</span></h3>
+  <h3>Spent Today: <span id="spent">0</span></h3>
+  <h3>Balance: <span id="balance">0</span></h3>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

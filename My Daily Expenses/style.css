@@ -1,0 +1,141 @@
+/* RESET */
+* {
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ffd6e8, #ffeaf4);
+  transition: background 0.4s ease;
+}
+
+/* THEME BUTTONS */
+.themes {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+}
+
+.themes button {
+  width: 34px;
+  height: 34px;
+  margin-left: 6px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* APP CARD */
+.app {
+  width: 330px;
+  padding: 20px;
+  border-radius: 20px;
+  background: var(--card);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+/* INPUTS */
+input, select {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+/* BUTTONS */
+.app button {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* TEXT */
+h2, h3 {
+  color: var(--text);
+}
+
+/* ===== HISTORY ===== */
+#history {
+  margin-top: 10px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+/* CARD */
+.card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255,255,255,0.7);
+  padding: 10px;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+/* LEFT */
+.card-left {
+  text-align: left;
+}
+
+/* RIGHT */
+.card-right {
+  font-weight: bold;
+}
+
+/* COLORS */
+.income {
+  color: green;
+}
+
+.expense {
+  color: red;
+}
+
+/* ===== THEMES ===== */
+
+/* 🌸 PINK (default) */
+.pink {
+  --primary: #ff6fa5;
+  --card: #fff0f6;
+  --text: #d63384;
+  background: linear-gradient(135deg, #ffd6e8, #ffeaf4);
+}
+
+/* 🌿 GREEN */
+.green {
+  --primary: #66cc99;
+  --card: #eafff3;
+  --text: #1b7f5c;
+  background: linear-gradient(135deg, #d4f8e8, #ecfff7);
+}
+
+/* ☁️ BLUE */
+.blue {
+  --primary: #5dade2;
+  --card: #eef7ff;
+  --text: #21618c;
+  background: linear-gradient(135deg, #d6ecff, #eef7ff);
+}
+
+#history {
+  max-height: 350px;
+  overflow-y: auto;
+}
